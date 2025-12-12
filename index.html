@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Planner</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <div class="bg"></div>
+<header>
+    <h2 class="logo">✨Wedding Planner✨</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <button id="loginBtn">Login</button>
+    </nav>
+</header>
+<section id="home" class="home">
+    <h1>Make Your Wedding Unforgettable 💍</h1>
+    <p>Your dream wedding — we make into reality.</p>
+</section>
+<section id="portfolio">
+    <h2 class="title">Our Portfolio</h2>
+    <div class="portfolio-container">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/256737/pexels-photo-256737.jpeg" />
+            <h3>Royal Palace Wedding</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/169191/pexels-photo-169191.jpeg" />
+            <h3>Beach Destination</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/302552/pexels-photo-302552.jpeg" />
+            <h3>Luxury Outdoor Wedding</h3>
+        </div>
+    </div>
+</section>
+<section id="gallery">
+    <h2 class="title">Wedding Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.pexels.com/photos/265791/pexels-photo-265791.jpeg">
+        <img src="https://images.pexels.com/photos/573241/pexels-photo-573241.jpeg">
+        <img src="https://images.pexels.com/photos/845434/pexels-photo-845434.jpeg">
+        
+    </div>
+</section>
+<section id="contact">
+    <h2 class="title">Inquiry Form</h2>
+    <form>
+       <input type="text" placeholder="Your Name">
+       <input type="email" placeholder="Email">
+       <textarea placeholder="Your Message"></textarea>
+       <button>Submit</button>
+    </form>
+</section>
+<div id="loginPopup" class="popup" style="display:flex;">
+    <div class="popup-box">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button onclick="loginUser()">Login</button>
+        <p>Don’t have an account?
+            <span onclick="openSignup()">Signup</span>
+        </p>
+    </div>
+</div>
+<div id="signupPopup" class="popup">
+    <div class="popup-box">
+        <h2>Create Account</h2>
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPass" placeholder="Password">
+        <p class="note">Password must be 6 characters</p>
+        <button onclick="createAccount()">Signup</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
